@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.out
+atm
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
